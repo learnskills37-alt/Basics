@@ -8,3 +8,10 @@ PyWavelets>=1.4
 # optional, needed only for xgboost / lstm / cnn_lstm models:
 xgboost>=2.0
 torch>=2.1
+
+# lung_segmentation/ project:
+scipy>=1.10
+scikit-image>=0.21
+Pillow>=10.0
+matplotlib>=3.7
+kagglehub>=0.2  # optional, only needed to download the Kaggle dataset

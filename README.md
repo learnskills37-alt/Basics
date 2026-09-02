@@ -56,3 +56,10 @@ tests/test_smoke.py     end-to-end tests on a synthetic series (no network neede
 pip install pytest
 pytest tests/
 ```
+
+## Other projects in this repo
+
+- **Lung region segmentation** (classical CT-slice segmentation, built
+  against the Kaggle
+  [Lung Nodule Dataset](https://www.kaggle.com/datasets/ucimachinelearning/lung-nodule-dataset))
+  → [`lung_segmentation/README.md`](lung_segmentation/README.md)
